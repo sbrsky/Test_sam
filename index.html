@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7-Day MVP | From Idea to Launch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo-text">7DayMVP</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#tech">Tech</a></li>
+                <li><a href="#contact" class="nav-cta">Get Started</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <canvas id="particles-canvas"></canvas>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="badge-text">Prototype → MVP → Launch in 7 Days</span>
+                </div>
+                <h1 class="hero-title">
+                    We build your <span class="gradient-text">MVP in 7 days</span> — from idea to working product.
+                </h1>
+                <p class="hero-subtitle">
+                    Fast. Affordable. Scalable. Powered by AI & expert engineering.
+                </p>
+                <div class="hero-cta">
+                    <a href="#pricing" class="btn btn-primary">Start Your MVP Now</a>
+                    <a href="#work" class="btn btn-secondary">See Examples</a>
+                </div>
+            </div>
+            <div class="hero-timeline">
+                <div class="timeline-item" data-day="1">
+                    <div class="timeline-day">Day 1</div>
+                    <div class="timeline-label">Discovery</div>
+                </div>
+                <div class="timeline-item" data-day="2">
+                    <div class="timeline-day">Day 2</div>
+                    <div class="timeline-label">UX/UI</div>
+                </div>
+                <div class="timeline-item" data-day="3">
+                    <div class="timeline-day">Day 3-5</div>
+                    <div class="timeline-label">Development</div>
+                </div>
+                <div class="timeline-item" data-day="6">
+                    <div class="timeline-day">Day 6</div>
+                    <div class="timeline-label">Testing</div>
+                </div>
+                <div class="timeline-item" data-day="7">
+                    <div class="timeline-day">Day 7</div>
+                    <div class="timeline-label">Launch</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section" id="trust">
+        <div class="container">
+            <div class="trust-metrics">
+                <div class="metric-card">
+                    <div class="metric-number">70+</div>
+                    <div class="metric-label">MVPs Launched</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">7</div>
+                    <div class="metric-label">Days Avg Delivery</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">12</div>
+                    <div class="metric-label">Countries</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number">AI</div>
+                    <div class="metric-label">Powered Workflows</div>
+                </div>
+            </div>
+            <div class="testimonials">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"They delivered exactly what we needed in 7 days. The quality exceeded our expectations."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div class="author-info">
+                            <div class="author-name">Sarah Martinez</div>
+                            <div class="author-role">Founder, FinTech Startup</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The AI-assisted development process was incredible. We went from concept to users in a week."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JK</div>
+                        <div class="author-info">
+                            <div class="author-name">James Kim</div>
+                            <div class="author-role">CEO, Marketplace App</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Best investment we made. Professional, fast, and the Supabase backend is rock solid."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AL</div>
+                        <div class="author-info">
+                            <div class="author-name">Alex Liu</div>
+                            <div class="author-role">CTO, SaaS Platform</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Examples Section -->
+    <section class="work-section" id="work">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Work</h2>
+                <p class="section-subtitle">Real MVPs delivered in 7 days</p>
+            </div>
+            <div class="work-slider">
+                <div class="slider-track">
+                    <div class="work-card" data-project="fintech-app">
+                        <div class="work-card-image">
+                            <div class="work-image-placeholder fintech-bg"></div>
+                        </div>
+                        <div class="work-card-content">
+                            <div class="work-tags">
+                                <span class="tag">FinTech</span>
+                                <span class="tag">AI</span>
+                                <span class="tag">Mobile App</span>
+                            </div>
+                            <h3 class="work-card-title">Payment Gateway MVP</h3>
+                            <p class="work-card-desc">Secure payment processing with AI fraud detection.</p>
+                            <a href="project-fintech.html" class="work-card-link">View Case Study →</a>
+                        </div>
+                    </div>
+                    <div class="work-card" data-project="marketplace">
+                        <div class="work-card-image">
+                            <div class="work-image-placeholder marketplace-bg"></div>
+                        </div>
+                        <div class="work-card-content">
+                            <div class="work-tags">
+                                <span class="tag">Marketplace</span>
+                                <span class="tag">E-commerce</span>
+                                <span class="tag">Web App</span>
+                            </div>
+                            <h3 class="work-card-title">Local Marketplace Platform</h3>
+                            <p class="work-card-desc">Community-driven marketplace connecting local sellers and buyers.</p>
+                            <a href="project-marketplace.html" class="work-card-link">View Case Study →</a>
+                        </div>
+                    </div>
+                    <div class="work-card" data-project="saas-platform">
+                        <div class="work-card-image">
+                            <div class="work-image-placeholder saas-bg"></div>
+                        </div>
+                        <div class="work-card-content">
+                            <div class="work-tags">
+                                <span class="tag">SaaS</span>
+                                <span class="tag">AI</span>
+                                <span class="tag">Dashboard</span>
+                            </div>
+                            <h3 class="work-card-title">AI Analytics Dashboard</h3>
+                            <p class="work-card-desc">Real-time analytics platform with AI-powered insights.</p>
+                            <a href="project-saas.html" class="work-card-link">View Case Study →</a>
+                        </div>
+                    </div>
+                    <div class="work-card" data-project="health-app">
+                        <div class="work-card-image">
+                            <div class="work-image-placeholder health-bg"></div>
+                        </div>
+                        <div class="work-card-content">
+                            <div class="work-tags">
+                                <span class="tag">HealthTech</span>
+                                <span class="tag">Mobile</span>
+                                <span class="tag">AI</span>
+                            </div>
+                            <h3 class="work-card-title">Fitness Tracking App</h3>
+                            <p class="work-card-desc">AI-powered personal trainer with real-time coaching.</p>
+                            <a href="project-health.html" class="work-card-link">View Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev" aria-label="Previous">←</button>
+                <button class="slider-btn next" aria-label="Next">→</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section" id="process">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How We Build Your MVP in Just 7 Days</h2>
+                <p class="section-subtitle">A streamlined process powered by AI and expert engineering</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-icon">
+                        <div class="icon-circle">1</div>
+                    </div>
+                    <h3 class="step-title">Idea & Brief</h3>
+                    <p class="step-description">We define the core feature set and align on your vision.</p>
+                </div>
+                <div class="process-connector"></div>
+                <div class="process-step">
+                    <div class="step-icon">
+                        <div class="icon-circle">2</div>
+                    </div>
+                    <h3 class="step-title">UX/UI</h3>
+                    <p class="step-description">Rapid wireframes + polished UI design in Figma.</p>
+                </div>
+                <div class="process-connector"></div>
+                <div class="process-step">
+                    <div class="step-icon">
+                        <div class="icon-circle">3</div>
+                    </div>
+                    <h3 class="step-title">Build with AI</h3>
+                    <p class="step-description">AI-assisted coding, Supabase backend, scalable architecture.</p>
+                </div>
+                <div class="process-connector"></div>
+                <div class="process-step">
+                    <div class="step-icon">
+                        <div class="icon-circle">4</div>
+                    </div>
+                    <h3 class="step-title">Launch & Handover</h3>
+                    <p class="step-description">Deployment + documentation + ongoing support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Pricing</h2>
+                <p class="section-subtitle">Choose the plan that fits your needs</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">MVP Starter</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">$4,999</span>
+                        </div>
+                        <div class="pricing-delivery">7 Days Delivery</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Core MVP features</li>
+                        <li>✓ Responsive design</li>
+                        <li>✓ Supabase backend</li>
+                        <li>✓ Basic deployment</li>
+                        <li>✓ Documentation</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-pricing">Order MVP</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">MVP Pro</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">$9,999</span>
+                        </div>
+                        <div class="pricing-delivery">7 Days Delivery</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ All Starter features</li>
+                        <li>✓ Advanced UI/UX</li>
+                        <li>✓ AI integrations</li>
+                        <li>✓ Payment processing</li>
+                        <li>✓ Analytics dashboard</li>
+                        <li>✓ Priority support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-pricing">Order MVP</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Custom SaaS</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">Custom</span>
+                        </div>
+                        <div class="pricing-delivery">7-14 Days</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Everything in Pro</li>
+                        <li>✓ Multi-tenant architecture</li>
+                        <li>✓ Custom integrations</li>
+                        <li>✓ Advanced security</li>
+                        <li>✓ White-label options</li>
+                        <li>✓ Dedicated team</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-pricing">Get Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="tech-section" id="tech">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Built on Modern Tech Stack</h2>
+                <p class="section-subtitle">Scalable, secure, production-ready</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <div class="tech-icon">⚛️</div>
+                    <div class="tech-name">React</div>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">▲</div>
+                    <div class="tech-name">Next.js</div>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon supabase-icon">S</div>
+                    <div class="tech-name">Supabase</div>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">🎨</div>
+                    <div class="tech-name">Figma</div>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">💳</div>
+                    <div class="tech-name">Stripe</div>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">▲</div>
+                    <div class="tech-name">Vercel</div>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon">🤖</div>
+                    <div class="tech-name">AI Tools</div>
+                </div>
+            </div>
+            <div class="tech-highlight">
+                <p>Built on <strong>Supabase</strong> — scalable, secure, production-ready backend.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <span class="logo-text">7DayMVP</span>
+                        <p>From idea to launch in 7 days.</p>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Menu</h4>
+                    <ul class="footer-links">
+                        <li><a href="#work">Work</a></li>
+                        <li><a href="#process">Process</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#tech">Technology</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@7daymvp.com">hello@7daymvp.com</a></li>
+                        <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Social</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" target="_blank">Twitter</a></li>
+                        <li><a href="#" target="_blank">LinkedIn</a></li>
+                        <li><a href="#" target="_blank">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 7DayMVP. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

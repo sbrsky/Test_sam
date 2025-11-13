@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Marketplace Platform - 7DayMVP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .project-hero {
+            padding: 120px 0 80px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            text-align: center;
+            color: white;
+        }
+        .project-hero h1 {
+            font-size: clamp(2rem, 5vw, 4rem);
+            margin-bottom: 1rem;
+        }
+        .project-hero p {
+            font-size: 1.25rem;
+            opacity: 0.9;
+        }
+        .project-content {
+            padding: 4rem 0;
+        }
+        .project-section {
+            margin-bottom: 4rem;
+        }
+        .project-section h2 {
+            font-family: var(--font-primary);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            background: var(--gradient-purple);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .project-card {
+            padding: 2rem;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+        }
+        .project-card h3 {
+            font-family: var(--font-primary);
+            margin-bottom: 1rem;
+        }
+        .project-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        .project-card li {
+            padding: 0.5rem 0;
+            color: var(--text-secondary);
+        }
+        .project-card li:before {
+            content: "✓ ";
+            color: var(--primary);
+            font-weight: bold;
+        }
+        .mockup-container {
+            margin: 2rem 0;
+            padding: 2rem;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+        }
+        .mockup-image {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+        .back-link:hover {
+            opacity: 0.8;
+        }
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .metric-box {
+            text-align: center;
+            padding: 2rem;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+        }
+        .metric-box .number {
+            font-family: var(--font-primary);
+            font-size: 3rem;
+            font-weight: 700;
+            background: var(--gradient-purple);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .metric-box .label {
+            color: var(--text-secondary);
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html" style="text-decoration: none;"><span class="logo-text">7DayMVP</span></a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#work">Work</a></li>
+                <li><a href="index.html#process">Process</a></li>
+                <li><a href="index.html#pricing">Pricing</a></li>
+                <li><a href="index.html#contact" class="nav-cta">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="container">
+            <a href="index.html#work" class="back-link">← Back to Projects</a>
+            <h1>Local Marketplace Platform</h1>
+            <p>Community-driven marketplace connecting local sellers and buyers</p>
+        </div>
+    </section>
+
+    <section class="project-content">
+        <div class="container">
+            <div class="project-section">
+                <h2>Project Overview</h2>
+                <p style="color: var(--text-secondary); font-size: 1.125rem; line-height: 1.8;">
+                    A startup wanted to create a local marketplace platform that connects neighborhood sellers with buyers. 
+                    The platform needed to support product listings, messaging, reviews, and secure transactions. 
+                    Built and launched in just 7 days with a focus on user experience and community engagement.
+                </p>
+            </div>
+
+            <div class="project-section">
+                <h2>Goals</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <h3>User Experience</h3>
+                        <ul>
+                            <li>Intuitive product browsing</li>
+                            <li>Easy listing creation</li>
+                            <li>Seamless messaging system</li>
+                        </ul>
+                    </div>
+                    <div class="project-card">
+                        <h3>Trust & Safety</h3>
+                        <ul>
+                            <li>User verification</li>
+                            <li>Review & rating system</li>
+                            <li>Secure payment escrow</li>
+                        </ul>
+                    </div>
+                    <div class="project-card">
+                        <h3>Community Features</h3>
+                        <ul>
+                            <li>Location-based search</li>
+                            <li>Category filtering</li>
+                            <li>Saved searches & favorites</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-section">
+                <h2>UI/UX Design</h2>
+                <div class="mockup-container">
+                    <div class="mockup-image">Marketplace Dashboard Mockup</div>
+                </div>
+                <p style="color: var(--text-secondary); margin-top: 1rem;">
+                    Modern, clean design with emphasis on product imagery, clear pricing, and easy navigation. 
+                    Mobile-first approach ensures great experience on all devices.
+                </p>
+            </div>
+
+            <div class="project-section">
+                <h2>Tech Stack</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <h3>Frontend</h3>
+                        <ul>
+                            <li>Next.js 14</li>
+                            <li>React + TypeScript</li>
+                            <li>Tailwind CSS</li>
+                            <li>Image optimization</li>
+                        </ul>
+                    </div>
+                    <div class="project-card">
+                        <h3>Backend</h3>
+                        <ul>
+                            <li>Supabase Database</li>
+                            <li>Real-time subscriptions</li>
+                            <li>Storage for images</li>
+                            <li>Full-text search</li>
+                        </ul>
+                    </div>
+                    <div class="project-card">
+                        <h3>Features</h3>
+                        <ul>
+                            <li>Stripe payments</li>
+                            <li>Email notifications</li>
+                            <li>Map integration</li>
+                            <li>Vercel deployment</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-section">
+                <h2>Timeline</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <h3>Day 1</h3>
+                        <p style="color: var(--text-secondary);">Requirements & user flows</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Day 2</h3>
+                        <p style="color: var(--text-secondary);">UI/UX design & wireframes</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Day 3-5</h3>
+                        <p style="color: var(--text-secondary);">Development & integrations</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Day 6</h3>
+                        <p style="color: var(--text-secondary);">Testing & refinements</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Day 7</h3>
+                        <p style="color: var(--text-secondary);">Launch & onboarding</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-section">
+                <h2>Results</h2>
+                <div class="metrics-grid">
+                    <div class="metric-box">
+                        <div class="number">7</div>
+                        <div class="label">Days to Launch</div>
+                    </div>
+                    <div class="metric-box">
+                        <div class="number">500+</div>
+                        <div class="label">Active Users</div>
+                    </div>
+                    <div class="metric-box">
+                        <div class="number">1,200+</div>
+                        <div class="label">Listings Created</div>
+                    </div>
+                    <div class="metric-box">
+                        <div class="number">4.8/5</div>
+                        <div class="label">User Rating</div>
+                    </div>
+                </div>
+                <p style="color: var(--text-secondary); margin-top: 2rem; font-size: 1.125rem;">
+                    The marketplace launched successfully and gained 500+ active users in the first month. 
+                    Over 1,200 product listings were created, and the platform maintained a 4.8/5 user rating. 
+                    The real-time messaging and secure payment features drove high user engagement.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <span class="logo-text">7DayMVP</span>
+                        <p>From idea to launch in 7 days.</p>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Menu</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#work">Work</a></li>
+                        <li><a href="index.html#process">Process</a></li>
+                        <li><a href="index.html#pricing">Pricing</a></li>
+                        <li><a href="index.html#tech">Technology</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:hello@7daymvp.com">hello@7daymvp.com</a></li>
+                        <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 7DayMVP. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
